@@ -1,6 +1,7 @@
 ---
 page: 133
 first_line: prabhu kahe—kahilāṅ ei mahāmantra
+lastmod: 2025-08-30
 ---
 
 # Hare Kṛṣṇa mahāmantra

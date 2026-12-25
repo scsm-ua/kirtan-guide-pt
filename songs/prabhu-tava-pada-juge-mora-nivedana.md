@@ -1,6 +1,7 @@
 ---
 page: 142
 first_line: prabhu tava pada-yuge mora nivedana
+lastmod: 2026-01-01
 ---
 
 # Śrī Śikṣāṣṭakam

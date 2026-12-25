@@ -1,6 +1,7 @@
 ---
 page: 88
 first_line: yadi, gaura nā ha’ta
+lastmod: 2026-01-01
 ---
 
 # Yadi, gaura nā ha’ta

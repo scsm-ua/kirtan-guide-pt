@@ -1,6 +1,7 @@
 ---
 page: 115
 first_line: ātma-nivedana
+lastmod: 2025-08-30
 ---
 
 # Ātma-nivedana

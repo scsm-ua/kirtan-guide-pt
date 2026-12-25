@@ -1,6 +1,7 @@
 ---
 page: 144
 first_line: anādi karama-phale
+lastmod: 2026-01-01
 ---
 
 # Śrī Śikṣāṣṭakam

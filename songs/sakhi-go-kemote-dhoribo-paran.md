@@ -1,6 +1,7 @@
 ---
 page: 152
 first_line: (sakhi go) kemate dhariba parāṇa
+lastmod: 2025-08-30
 ---
 
 # Śrī Śikṣāṣṭakam

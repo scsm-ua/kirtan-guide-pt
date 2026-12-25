@@ -1,6 +1,7 @@
 ---
 page: 129
 first_line: hari-nāma mahāmantra sarva-mantra-sāra
+lastmod: 2026-09-13
 ---
 
 # Daśa-vidha Nāmāparādha

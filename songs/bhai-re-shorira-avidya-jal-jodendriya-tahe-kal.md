@@ -1,6 +1,7 @@
 ---
 page: 230
 first_line: bhāi re! śarīra avidyā-jāla jaḍendriya tāhe kāla
+lastmod: 2026-01-01
 ---
 
 # Śrī Prasāda-sevāya Gīti

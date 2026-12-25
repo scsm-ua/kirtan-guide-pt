@@ -1,6 +1,7 @@
 ---
 page: 118
 first_line: kabe ha’be bala se-dina āmāra
+lastmod: 2026-09-13
 ---
 
 # Kabe ha’be bala

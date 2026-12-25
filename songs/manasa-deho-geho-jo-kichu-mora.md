@@ -1,6 +1,7 @@
 ---
 page: 98
 first_line: mānasa, deha, geha
+lastmod: 2026-01-01
 ---
 
 # Mānasa Deho Geho

@@ -1,6 +1,7 @@
 ---
 page: 127
 first_line: e ghora-saṁsāre
+lastmod: 2026-01-01
 ---
 
 # E ghora saṁsāre

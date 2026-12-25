@@ -1,6 +1,7 @@
 ---
 page: 51
 first_line: saṁsāra-dāvānala-līḍha-loka
+lastmod: 2026-01-01
 ---
 
 # Śrī Śrī Gurvāṣṭakam

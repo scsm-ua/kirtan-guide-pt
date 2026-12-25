@@ -1,6 +1,7 @@
 ---
 page: 61
 first_line: śrī guru charaṇa-padma
+lastmod: 2026-01-01
 ---
 
 # Śrī Guru-vaiṣṇava Māhātmya-gīti

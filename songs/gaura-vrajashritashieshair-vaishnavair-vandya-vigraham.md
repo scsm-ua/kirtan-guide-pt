@@ -1,6 +1,7 @@
 ---
 page: 45
 first_line: gaura-vrajāśritāśeṣair vaiṣṇavair vandya-vigraham
+lastmod: 2025-08-30
 ---
 
 # Śrīla Jagannāth Dās Bābājī Mahārāj

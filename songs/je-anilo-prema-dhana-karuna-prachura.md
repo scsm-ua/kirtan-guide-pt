@@ -1,6 +1,7 @@
 ---
 page: 207
 first_line: ye ānila prema-dhana
+lastmod: 2026-01-01
 ---
 
 # Viraha-gīti

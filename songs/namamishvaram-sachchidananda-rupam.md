@@ -1,6 +1,7 @@
 ---
 page: 218
 first_line: namāmīśvaraṁ sachchidānanda-rūpaṁ
+lastmod: 2026-01-01
 ---
 
 # Śrī Śrī Dāmodarāṣtakam

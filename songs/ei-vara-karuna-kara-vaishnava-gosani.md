@@ -1,6 +1,7 @@
 ---
 page: 69
 first_line: ei-bāra karuṇā kara
+lastmod: 2026-01-01
 ---
 
 # Vaiṣṇava Vijñāpti

@@ -1,6 +1,7 @@
 ---
 page: 39
 first_line: namo namaḥ tulasī mahārāṇī
+lastmod: 2026-01-01
 ---
 
 # Śrī Tulasī-parikramā-gīti

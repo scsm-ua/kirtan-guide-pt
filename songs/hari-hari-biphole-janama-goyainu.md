@@ -1,6 +1,7 @@
 ---
 page: 110
 first_line: hari hari! viphale janama goṅāinu
+lastmod: 2026-01-01
 ---
 
 # Iṣṭa-deve Vijñapti

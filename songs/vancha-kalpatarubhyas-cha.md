@@ -2,6 +2,7 @@
 page: 46
 author: Śrīla Rūpa Goswāmī Prabhu
 first_line: vāñchhā-kalpa-tarubhyaś cha
+lastmod: 2026-01-01
 ---
 
 # vāñchhā-kalpa-tarubhyaś cha

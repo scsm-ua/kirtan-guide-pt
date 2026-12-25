@@ -1,6 +1,7 @@
 ---
 page: 68
 first_line: ṭhākura-vaiṣṇava-pada
+lastmod: 2026-01-01
 ---
 
 # Ṭhākura-vaiṣṇava-pada

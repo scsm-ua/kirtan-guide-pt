@@ -1,6 +1,7 @@
 ---
 page: 64
 first_line: (ohe) vaiṣṇava ṭhākura
+lastmod: 2025-08-30
 ---
 
 # Śrī Vaiṣṇava-mahimā-gīti

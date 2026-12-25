@@ -1,6 +1,7 @@
 ---
 page: 43
 first_line: devaṁ divya-tanuṁ suchanda-vadanaṁ bālārka-chelāñchitaṁ
+lastmod: 2026-01-01
 ---
 
 # Śrīla Bhakti Rakṣak Śrīdhar Dev-Goswāmī Mahārāj

@@ -1,6 +1,7 @@
 ---
 page: 155
 first_line: yoga-pīṭhopari-sthita
+lastmod: 2026-01-01
 ---
 
 # Śrī Śikṣāṣṭakam

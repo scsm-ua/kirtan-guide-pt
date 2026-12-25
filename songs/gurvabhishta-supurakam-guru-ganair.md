@@ -1,6 +1,7 @@
 ---
 page: 42
 first_line: gurv-ābhīṣṭa-supūrakaṁ guru-gaṇair
+lastmod: 2026-01-01
 ---
 
 # Śrīla Bhakti Sundar Govinda Dev-Goswāmī Mahārāj

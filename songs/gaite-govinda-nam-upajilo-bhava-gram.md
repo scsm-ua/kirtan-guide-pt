@@ -1,6 +1,7 @@
 ---
 page: 151
 first_line: gāite govinda-nāma upajila bhāva-grāma
+lastmod: 2025-08-30
 ---
 
 # Śrī Śikṣāṣṭakam

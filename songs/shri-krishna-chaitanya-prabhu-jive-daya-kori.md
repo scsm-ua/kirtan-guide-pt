@@ -1,6 +1,7 @@
 ---
 page: 55
 first_line: śrī-kṛṣṇa-chaitanya prabhu jīve dayā kari
+lastmod: 2026-09-13
 ---
 
 # Invocação Auspiciosa a Śaraṇāgati

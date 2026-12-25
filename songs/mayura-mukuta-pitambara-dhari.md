@@ -1,6 +1,7 @@
 ---
 page: 102
 first_line: mayūra-mukuṭa-pītāmbara-dhārī
+lastmod: 2025-08-30
 ---
 
 # Mayūra Mukuṭa

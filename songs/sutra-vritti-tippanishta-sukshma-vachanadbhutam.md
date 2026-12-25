@@ -1,6 +1,7 @@
 ---
 page: 169
 first_line: sūtra-vṛtti-ṭippanīṣṭa-sūkṣma-vāchanādbhutaṁ
+lastmod: 2026-01-01
 ---
 
 # Śrī Śrī Prema-dhāma-deva Stotram

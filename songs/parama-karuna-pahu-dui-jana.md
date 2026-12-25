@@ -1,6 +1,7 @@
 ---
 page: 74
 first_line: parama karuṇa
+lastmod: 2026-01-01
 ---
 
 # Śrī Śrī Gaura-Nityānander Dayā
