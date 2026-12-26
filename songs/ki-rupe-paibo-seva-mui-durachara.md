@@ -1,6 +1,7 @@
 ---
 page: 67
 first_line: ki-rūpe pāiba sevā
+lastmod: 2026-01-01
 ---
 
 # Ki-rūpe pāiba sevā

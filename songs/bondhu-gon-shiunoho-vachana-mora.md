@@ -1,6 +1,7 @@
 ---
 page: 153
 first_line: (bandhu-gaṇa) śunaha vachana
+lastmod: 2026-09-13
 ---
 
 # Śrī Śikṣāṣṭakam

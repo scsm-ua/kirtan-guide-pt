@@ -1,6 +1,7 @@
 ---
 page: 106
 first_line: jaya rādhe, jaya kṛṣṇa
+lastmod: 2025-08-30
 ---
 
 # Śrī Vraja-dhāma-mahimāmṛta

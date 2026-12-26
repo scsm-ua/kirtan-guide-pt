@@ -1,6 +1,7 @@
 ---
 page: 193
 first_line: śrī sanātanānurūpa-jīva-sampradāyakaṁ
+lastmod: 2026-01-01
 ---
 
 # Śrī Śrī Prema-dhāma-deva Stotram

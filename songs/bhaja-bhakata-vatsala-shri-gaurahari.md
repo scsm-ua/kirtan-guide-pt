@@ -1,6 +1,7 @@
 ---
 page: 25
 first_line: bhaja bhakata-vatsala
+lastmod: 2026-01-01
 ---
 
 # Śrī Bhoga Ārati Gīti

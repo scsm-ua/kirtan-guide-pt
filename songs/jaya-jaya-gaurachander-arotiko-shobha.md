@@ -1,6 +1,7 @@
 ---
 page: 28
 first_line: (kibā) jaya jaya gorāchā̐der
+lastmod: 2025-08-30
 ---
 
 # Śrī Gaura Ārati

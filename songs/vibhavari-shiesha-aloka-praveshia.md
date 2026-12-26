@@ -1,6 +1,7 @@
 ---
 page: 58
 first_line: vibhāvarī śeṣa
+lastmod: 2026-01-01
 ---
 
 # Vibhāvarī Śeṣa

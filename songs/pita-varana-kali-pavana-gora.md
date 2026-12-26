@@ -1,6 +1,7 @@
 ---
 page: 135
 first_line: pīta-varaṇa kali-pāvana gorā
+lastmod: 2026-01-01
 ---
 
 # Śrī Śikṣāṣṭakam

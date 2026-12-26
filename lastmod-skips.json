@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "commits": {
+    "6eab0e43f35e584e1c19cafe5115efcfa541b571": {
+      "date": "2026-01-02",
+      "subject": "Using songbook parsing lib (#2)",
+      "files": [
+        "songs/yoga-pithopari-sthita-ashta-sakhi-subeshtita.md"
+      ]
+    },
+    "a4420f551bcda1ee40e2a482c32be8d39d0754c4": {
+      "date": "2026-11-01",
+      "subject": "Refactor schema (#3)",
+      "files": [
+        "songs/jaya-jaya-gaurachander-arotiko-shobha.md",
+        "songs/radha-madhava-kunja-bihari.md"
+      ]
+    }
+  }
+}

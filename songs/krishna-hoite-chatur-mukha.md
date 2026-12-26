@@ -2,6 +2,7 @@
 page: 204
 author: Śrīla Sarasvatī Ṭhākur
 first_line: kṛṣṇa haite chatur-mukha
+lastmod: 2026-01-01
 ---
 
 # Śrī Guru-paramparā

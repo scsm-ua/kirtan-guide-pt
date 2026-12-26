@@ -1,6 +1,7 @@
 ---
 page: 217
 first_line: rādhe jaya jaya mādhava-dayite
+lastmod: 2026-01-01
 ---
 
 # Śrī Rādhikā-stava

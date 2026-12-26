@@ -1,6 +1,7 @@
 ---
 page: 211
 first_line: śrī hari-vāsare hari-kīrtana-vidhāna
+lastmod: 2026-01-01
 ---
 
 # Śrī Harivāsar Gīti

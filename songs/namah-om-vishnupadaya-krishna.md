@@ -1,6 +1,7 @@
 ---
 page: 48
 first_line: namaḥ om viṣṇupādāya kṛṣṇa
+lastmod: 2025-08-30
 ---
 
 # Praṇām Mantra to Śrīla A.C Bhaktivedānta Swāmī Mahārāj Prabhupād

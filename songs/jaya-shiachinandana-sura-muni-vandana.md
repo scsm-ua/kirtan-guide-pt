@@ -1,6 +1,7 @@
 ---
 page: 23
 first_line: jaya śachī-nandana
+lastmod: 2026-01-01
 ---
 
 # Śrī Śachīnandana-vandanā

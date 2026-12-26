@@ -1,6 +1,7 @@
 ---
 page: 73
 first_line: akrodha paramānanda
+lastmod: 2026-01-01
 ---
 
 # Akrodha paramānanda

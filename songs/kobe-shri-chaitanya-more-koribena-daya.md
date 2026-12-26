@@ -1,6 +1,7 @@
 ---
 page: 38
 first_line: kabe śrī chaitanya more karibena dayā
+lastmod: 2026-01-01
 ---
 
 # Dainya Prārthanā Gīti

@@ -1,6 +1,7 @@
 ---
 page: 30
 first_line: jayare jayare jaya gaura-sarasvatī
+lastmod: 2026-01-01
 ---
 
 # Śrī Sāraswat Ārati

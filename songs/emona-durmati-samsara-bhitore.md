@@ -1,6 +1,7 @@
 ---
 page: 78
 first_line: emana durmati
+lastmod: 2026-01-01
 ---
 
 # Dainyātmikā

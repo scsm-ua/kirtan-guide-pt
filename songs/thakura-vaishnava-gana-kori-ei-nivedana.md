@@ -1,6 +1,7 @@
 ---
 page: 66
 first_line: ṭhākura vaiṣṇava-gaṇa
+lastmod: 2026-01-01
 ---
 
 # Ṭhākura-vaiṣṇava-gaṇa

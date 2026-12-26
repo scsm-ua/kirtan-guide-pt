@@ -1,6 +1,7 @@
 ---
 page: 15
 first_line: jaya jaya girirājer ārati viśāla
+lastmod: 2026-01-01
 ---
 
 # Śrī Govinda Kuṇḍa Govardhan Ārati

@@ -1,6 +1,7 @@
 ---
 page: 87
 first_line: gaurā pahu̐ nā
+lastmod: 2026-01-01
 ---
 
 # Gaurā Pahu̐

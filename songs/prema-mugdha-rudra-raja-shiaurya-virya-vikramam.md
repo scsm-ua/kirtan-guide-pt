@@ -1,6 +1,7 @@
 ---
 page: 180
 first_line: prema-mugdha-rudra-rāja-śaurya-vīrya-vikramaṁ
+lastmod: 2026-01-01
 ---
 
 # Śrī Śrī Prema-dhāma-deva Stotram

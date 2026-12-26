@@ -1,6 +1,7 @@
 ---
 page: 10
 first_line: jaya jaya gurudever
+lastmod: 2026-01-01
 ---
 
 # Śrī Guru Ārati

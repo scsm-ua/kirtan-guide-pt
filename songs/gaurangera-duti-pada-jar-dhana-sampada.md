@@ -1,6 +1,7 @@
 ---
 page: 77
 first_line: gaurāṅgera duṭi pada
+lastmod: 2025-08-30
 ---
 
 # Sāvaraṇa-Śrī-Gaura-mahimā

@@ -1,6 +1,7 @@
 ---
 page: 122
 first_line: kabe gaura-vane
+lastmod: 2026-01-01
 ---
 
 # Siddhi-Lālasā

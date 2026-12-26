@@ -1,6 +1,7 @@
 ---
 page: 45
 first_line: vande bhaktivinodaṁ śrī-gaura-śakti-svarūpakam
+lastmod: 2026-01-01
 ---
 
 # Śrīla Bhakti Vinod Ṭhākur

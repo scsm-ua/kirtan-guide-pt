@@ -1,6 +1,7 @@
 ---
 page: 139
 first_line: śrī-kṛṣṇa-kīrtane yadi mānasa tohāra
+lastmod: 2026-01-01
 ---
 
 # Śrī Śikṣāṣṭakam

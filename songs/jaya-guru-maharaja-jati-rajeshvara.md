@@ -1,6 +1,7 @@
 ---
 page: 12
 first_line: jaya ‘guru-mahārāja’
+lastmod: 2026-01-01
 ---
 
 # Śrī Guru Ārati Stuti

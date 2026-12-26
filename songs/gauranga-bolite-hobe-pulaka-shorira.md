@@ -1,6 +1,7 @@
 ---
 page: 118
 first_line: ‘gaurāṅga’ balite habe
+lastmod: 2026-01-01
 ---
 
 # ‘Gaurāṅga’ bolite habe

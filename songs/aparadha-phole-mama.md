@@ -1,6 +1,7 @@
 ---
 page: 146
 first_line: aparādha-phale mama
+lastmod: 2026-01-01
 ---
 
 # Śrī Śikṣāṣṭakam

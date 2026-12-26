@@ -1,6 +1,7 @@
 ---
 page: 149
 first_line: gāite gāite nāma ki daśā ha-ila
+lastmod: 2026-09-13
 ---
 
 # Śrī Śikṣāṣṭakam
